@@ -33,7 +33,6 @@ Declaration(Class(qudt:ElectricDipoleMomentUnit))
 Declaration(Class(qudt:EnergyAndWorkUnit))
 Declaration(Class(qudt:FrequencyUnit))
 Declaration(Class(qudt:LengthUnit))
-Declaration(Class(dc:publisher))
 Declaration(Class(gc:AbInitioScf))
 Declaration(Class(gc:AbinitioScf))
 Declaration(Class(gc:AhlrichsBasisSet))
@@ -220,6 +219,7 @@ Declaration(Class(gc:PBE))
 Declaration(Class(gc:PBE0))
 Declaration(Class(gc:PBE96C))
 Declaration(Class(gc:PBE96X))
+Declaration(Class(gc:Publisher))
 Declaration(Class(gc:PW))
 Declaration(Class(gc:PW91))
 Declaration(Class(gc:PW91C))
@@ -1286,7 +1286,7 @@ AnnotationAssertion(rdfs:comment gc:hasPublisher "A property that relates public
 AnnotationAssertion(rdfs:label gc:hasPublisher "Publisher of the publication"@en)
 SubObjectPropertyOf(gc:hasPublisher gc:extraGCObjectProperty)
 ObjectPropertyDomain(gc:hasPublisher gc:ComputationalChemistryPublication)
-ObjectPropertyRange(gc:hasPublisher dc:publisher)
+ObjectPropertyRange(gc:hasPublisher gc:Publisher)
 
 # Object Property: gc:hasQuantity (Quantity)
 
@@ -3299,6 +3299,11 @@ AnnotationAssertion(rdfs:comment gc:PBE96X "Perdew-Burke-Ernzerhof 1996 exchange
 AnnotationAssertion(rdfs:isDefinedBy gc:PBE96X <http://chemicalsemantics.com/>)
 AnnotationAssertion(rdfs:label gc:PBE96X "PBE96X"@en)
 SubClassOf(gc:PBE96X gc:ExchangeFunctional)
+
+# Class: gc:Publisher (Publisher)
+
+AnnotationAssertion(rdfs:label gc:Publisher "Publisher"@en)
+AnnotationAssertion(rdfs:comment gc:Publisher "An interim class added only to preserve the range of the `hasPublisher` object property for now, as it wrongly used the dce:publisher relation as an owl:Class before (unallowed / unintended punning). This class will have to be replaced or even removed in another iteration."@en)
 
 # Class: gc:PW (PW)
 
