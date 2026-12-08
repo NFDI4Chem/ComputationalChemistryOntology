@@ -24,7 +24,6 @@ Annotation(dcterms:description "COCHO, the computational chemistry ontology, des
 Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/>)
 Annotation(dcterms:title "Computational Chemistry Ontology")
 
-Declaration(Class(<http://purl.obolibrary.org/obo/COCHO_0000000>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -1982,11 +1981,6 @@ DataPropertyRange(gc:hasVisibility xsd:string)
 ############################
 #   Classes
 ############################
-
-# Class: <http://purl.obolibrary.org/obo/COCHO_0000000> (root node)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COCHO_0000000> "root node"@en)
-
 
 # Class: gc:AbInitioScf (Ab initio SCF)
 
