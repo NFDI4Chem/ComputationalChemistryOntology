@@ -495,7 +495,6 @@ Declaration(DataProperty(obo:COCHO_hasSystemMultiplicity))
 Declaration(DataProperty(obo:COCHO_hasTag))
 Declaration(DataProperty(obo:COCHO_hasTechnology))
 Declaration(DataProperty(obo:COCHO_hasTextValue))
-Declaration(DataProperty(obo:COCHO_hasTransitionCount))
 Declaration(DataProperty(obo:COCHO_hasUnoccupiedOrbitalsIncluded))
 Declaration(DataProperty(obo:COCHO_hasValue))
 Declaration(DataProperty(obo:COCHO_hasVectorValue))
@@ -1921,10 +1920,6 @@ DataPropertyRange(obo:COCHO_hasTechnology rdfs:Literal)
 AnnotationAssertion(rdfs:comment obo:COCHO_hasTextValue "A property ..."@en)
 AnnotationAssertion(rdfs:label obo:COCHO_hasTextValue "Text Value"@en)
 SubDataPropertyOf(obo:COCHO_hasTextValue obo:COCHO_extraGCDataProperty)
-
-# Data Property: obo:COCHO_hasTransitionCount (has transition count)
-
-DataPropertyRange(obo:COCHO_hasTransitionCount xsd:int)
 
 # Data Property: obo:COCHO_hasUnoccupiedOrbitalsIncluded (has unoccupied orbitals included)
 
