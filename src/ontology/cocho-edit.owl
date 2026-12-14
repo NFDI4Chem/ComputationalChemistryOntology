@@ -455,7 +455,6 @@ Declaration(DataProperty(obo:COCHO_hasEmail))
 Declaration(DataProperty(obo:COCHO_hasFile))
 Declaration(DataProperty(obo:COCHO_hasFirstName))
 Declaration(DataProperty(obo:COCHO_hasFloatValue))
-Declaration(DataProperty(obo:COCHO_hasForceField))
 Declaration(DataProperty(obo:COCHO_hasInChIKey))
 Declaration(DataProperty(obo:COCHO_hasInChIString))
 Declaration(DataProperty(obo:COCHO_hasIndex))
@@ -1655,10 +1654,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasFloatValue "has float value"@en)
 SubDataPropertyOf(obo:COCHO_hasFloatValue obo:COCHO_hasValue)
 DataPropertyDomain(obo:COCHO_hasFloatValue obo:COCHO_FloatValue)
 DataPropertyRange(obo:COCHO_hasFloatValue xsd:float)
-
-# Data Property: obo:COCHO_hasForceField (has force field)
-
-DataPropertyRange(obo:COCHO_hasForceField xsd:string)
 
 # Data Property: obo:COCHO_hasInChIKey (has InChI key)
 
