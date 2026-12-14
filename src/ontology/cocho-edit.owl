@@ -482,7 +482,6 @@ Declaration(DataProperty(obo:COCHO_hasOrbitalCount))
 Declaration(DataProperty(obo:COCHO_hasOrbitalSymmetry))
 Declaration(DataProperty(obo:COCHO_hasOrganization))
 Declaration(DataProperty(obo:COCHO_hasOutput))
-Declaration(DataProperty(obo:COCHO_hasParameterSet))
 Declaration(DataProperty(obo:COCHO_hasPeakCount))
 Declaration(DataProperty(obo:COCHO_hasPropertyCount))
 Declaration(DataProperty(obo:COCHO_hasPublicationData))
@@ -1260,7 +1259,7 @@ SubObjectPropertyOf(obo:COCHO_hasParameter obo:COCHO_extraGCObjectProperty)
 
 # Object Property: obo:COCHO_hasParameterSet (has parameter set)
 
-AnnotationAssertion(rdfs:comment obo:COCHO_hasParameterSet "A property that defines the parametr set for calculations."@en)
+AnnotationAssertion(rdfs:comment obo:COCHO_hasParameterSet "A property that defines the parameter set for calculations."@en)
 AnnotationAssertion(rdfs:comment obo:COCHO_hasParameterSet "A property that describes a specific parameter set for Molecular Mechanics calculations."@en)
 AnnotationAssertion(rdfs:isDefinedBy obo:COCHO_hasParameterSet <http://chemicalsemantics.com/>)
 AnnotationAssertion(rdfs:label obo:COCHO_hasParameterSet "has parameter set"@en)
@@ -1833,10 +1832,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasOutput "has output"@en)
 SubDataPropertyOf(obo:COCHO_hasOutput obo:COCHO_hasPublicationData)
 DataPropertyDomain(obo:COCHO_hasOutput obo:COCHO_SourcePackage)
 DataPropertyRange(obo:COCHO_hasOutput xsd:string)
-
-# Data Property: obo:COCHO_hasParameterSet (has parameter set)
-
-DataPropertyRange(obo:COCHO_hasParameterSet xsd:string)
 
 # Data Property: obo:COCHO_hasPeakCount (Peak Count)
 
