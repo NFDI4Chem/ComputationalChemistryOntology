@@ -452,7 +452,6 @@ Declaration(DataProperty(obo:COCHO_hasCategory))
 Declaration(DataProperty(obo:COCHO_hasChainNumber))
 Declaration(DataProperty(obo:COCHO_hasElementSymbol))
 Declaration(DataProperty(obo:COCHO_hasEmail))
-Declaration(DataProperty(obo:COCHO_hasExcitedStateMethod))
 Declaration(DataProperty(obo:COCHO_hasFile))
 Declaration(DataProperty(obo:COCHO_hasFirstName))
 Declaration(DataProperty(obo:COCHO_hasFloatValue))
@@ -1635,10 +1634,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasEmail "has email")
 SubDataPropertyOf(obo:COCHO_hasEmail obo:COCHO_hasPublicationData)
 DataPropertyDomain(obo:COCHO_hasEmail obo:COCHO_Author)
 DataPropertyRange(obo:COCHO_hasEmail xsd:string)
-
-# Data Property: obo:COCHO_hasExcitedStateMethod (has excited state method)
-
-DataPropertyRange(obo:COCHO_hasExcitedStateMethod rdfs:Literal)
 
 # Data Property: obo:COCHO_hasFile (has file)
 
