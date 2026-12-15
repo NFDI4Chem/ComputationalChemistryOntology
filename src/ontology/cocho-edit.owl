@@ -443,7 +443,6 @@ Declaration(ObjectProperty(obo:COCHO_yAxisUnit))
 Declaration(DataProperty(obo:COCHO_extraGCDataProperty))
 Declaration(DataProperty(obo:COCHO_hasAtomCount))
 Declaration(DataProperty(obo:COCHO_hasAtomProperty))
-Declaration(DataProperty(obo:COCHO_hasBasisSet))
 Declaration(DataProperty(obo:COCHO_hasBondCount))
 Declaration(DataProperty(obo:COCHO_hasBondType))
 Declaration(DataProperty(obo:COCHO_hasCategory))
@@ -1574,10 +1573,6 @@ DataPropertyRange(obo:COCHO_hasAtomCount xsd:nonNegativeInteger)
 # Data Property: obo:COCHO_hasAtomProperty (Generic property of atoms)
 
 SubDataPropertyOf(obo:COCHO_hasAtomProperty obo:COCHO_hasMolecularData)
-
-# Data Property: obo:COCHO_hasBasisSet (has basis set)
-
-DataPropertyRange(obo:COCHO_hasBasisSet rdfs:Literal)
 
 # Data Property: obo:COCHO_hasBondCount (has bond count)
 
