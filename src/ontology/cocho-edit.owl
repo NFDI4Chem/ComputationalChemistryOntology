@@ -471,7 +471,6 @@ Declaration(DataProperty(obo:COCHO_hasName))
 Declaration(DataProperty(obo:COCHO_hasNaturalValue))
 Declaration(DataProperty(obo:COCHO_hasNumber))
 Declaration(DataProperty(obo:COCHO_hasNumberOfAtoms))
-Declaration(DataProperty(obo:COCHO_hasOpenShellTreatment))
 Declaration(DataProperty(obo:COCHO_hasOrbitalCount))
 Declaration(DataProperty(obo:COCHO_hasOrganization))
 Declaration(DataProperty(obo:COCHO_hasOutput))
@@ -1776,10 +1775,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasNumberOfAtoms "A property that deter
 AnnotationAssertion(rdfs:label obo:COCHO_hasNumberOfAtoms "Number of Atoms"@en)
 SubDataPropertyOf(obo:COCHO_hasNumberOfAtoms obo:COCHO_extraGCDataProperty)
 SubDataPropertyOf(obo:COCHO_hasNumberOfAtoms obo:COCHO_hasMolecularData)
-
-# Data Property: obo:COCHO_hasOpenShellTreatment (has open shell treatment)
-
-DataPropertyRange(obo:COCHO_hasOpenShellTreatment rdfs:Literal)
 
 # Data Property: obo:COCHO_hasOrbitalCount (has orbital count)
 
