@@ -468,7 +468,6 @@ Declaration(DataProperty(obo:COCHO_hasMethodology))
 Declaration(DataProperty(obo:COCHO_hasMolecularData))
 Declaration(DataProperty(obo:COCHO_hasMolecularFeature))
 Declaration(DataProperty(obo:COCHO_hasMolecularMechanics))
-Declaration(DataProperty(obo:COCHO_hasMultipleDeterminant))
 Declaration(DataProperty(obo:COCHO_hasName))
 Declaration(DataProperty(obo:COCHO_hasNaturalValue))
 Declaration(DataProperty(obo:COCHO_hasNumber))
@@ -1750,10 +1749,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasMolecularData "Generic Datatype Prop
 # Data Property: obo:COCHO_hasMolecularMechanics (There is Molecular Mechanical Calculation)
 
 SubDataPropertyOf(obo:COCHO_hasMolecularMechanics obo:COCHO_extraGCDataProperty)
-
-# Data Property: obo:COCHO_hasMultipleDeterminant (Multiple Determinant)
-
-DataPropertyRange(obo:COCHO_hasMultipleDeterminant xsd:positiveInteger)
 
 # Data Property: obo:COCHO_hasName (has name)
 
