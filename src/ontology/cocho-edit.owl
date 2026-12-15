@@ -446,7 +446,6 @@ Declaration(DataProperty(obo:COCHO_hasAtomCount))
 Declaration(DataProperty(obo:COCHO_hasAtomProperty))
 Declaration(DataProperty(obo:COCHO_hasBasisSet))
 Declaration(DataProperty(obo:COCHO_hasBondCount))
-Declaration(DataProperty(obo:COCHO_hasBondOrder))
 Declaration(DataProperty(obo:COCHO_hasBondType))
 Declaration(DataProperty(obo:COCHO_hasCategory))
 Declaration(DataProperty(obo:COCHO_hasChainNumber))
@@ -1591,10 +1590,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasBondCount "has bond count"@en)
 SubDataPropertyOf(obo:COCHO_hasBondCount obo:COCHO_hasMolecularData)
 DataPropertyDomain(obo:COCHO_hasBondCount ObjectUnionOf(obo:COCHO_Atom obo:COCHO_Molecule obo:COCHO_Residue))
 DataPropertyRange(obo:COCHO_hasBondCount xsd:nonNegativeInteger)
-
-# Data Property: obo:COCHO_hasBondOrder (Bond order)
-
-DataPropertyRange(obo:COCHO_hasBondOrder xsd:positiveInteger)
 
 # Data Property: obo:COCHO_hasCategory (has category)
 
