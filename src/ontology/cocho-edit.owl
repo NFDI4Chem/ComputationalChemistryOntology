@@ -463,7 +463,6 @@ Declaration(DataProperty(obo:COCHO_hasKey))
 Declaration(DataProperty(obo:COCHO_hasLastName))
 Declaration(DataProperty(obo:COCHO_hasMethod))
 Declaration(DataProperty(obo:COCHO_hasMethodFeature))
-Declaration(DataProperty(obo:COCHO_hasMethodology))
 Declaration(DataProperty(obo:COCHO_hasMolecularData))
 Declaration(DataProperty(obo:COCHO_hasMolecularFeature))
 Declaration(DataProperty(obo:COCHO_hasMolecularMechanics))
@@ -1727,11 +1726,6 @@ DataPropertyRange(obo:COCHO_hasMethod rdfs:Literal)
 AnnotationAssertion(rdfs:comment obo:COCHO_hasMethodFeature "The upper property for various properties related to computational methods")
 AnnotationAssertion(rdfs:isDefinedBy obo:COCHO_hasMethodFeature <http://chemicalsemantics.com/>)
 AnnotationAssertion(rdfs:label obo:COCHO_hasMethodFeature "Generic Datatype Property for Molecular Features related to methods of computations"@en)
-
-# Data Property: obo:COCHO_hasMethodology (has methodology)
-
-SubDataPropertyOf(obo:COCHO_hasMethodology obo:COCHO_hasMethodFeature)
-DataPropertyRange(obo:COCHO_hasMethodology xsd:string)
 
 # Data Property: obo:COCHO_hasMolecularData (Generic Datatype Property for Molecular Data)
 
