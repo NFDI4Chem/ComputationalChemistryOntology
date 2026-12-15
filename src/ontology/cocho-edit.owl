@@ -476,7 +476,6 @@ Declaration(DataProperty(obo:COCHO_hasPropertyCount))
 Declaration(DataProperty(obo:COCHO_hasPublicationData))
 Declaration(DataProperty(obo:COCHO_hasQuantumMechanics))
 Declaration(DataProperty(obo:COCHO_hasSecondaryStructure))
-Declaration(DataProperty(obo:COCHO_hasSource))
 Declaration(DataProperty(obo:COCHO_hasSpinType))
 Declaration(DataProperty(obo:COCHO_hasStatus))
 Declaration(DataProperty(obo:COCHO_hasSystemMultiplicity))
@@ -1343,9 +1342,7 @@ ObjectPropertyDomain(obo:COCHO_hasSingleReferenceStateType obo:COCHO_QuantumMech
 
 # Object Property: obo:COCHO_hasSource (Source of calculations (software))
 
-AnnotationAssertion(rdfs:comment obo:COCHO_hasSource "A property that describes softare package"@en)
 AnnotationAssertion(rdfs:comment obo:COCHO_hasSource "A property that reports what software package was used")
-AnnotationAssertion(rdfs:label obo:COCHO_hasSource "Source"@en)
 AnnotationAssertion(rdfs:label obo:COCHO_hasSource "Source of calculations (software)"@en)
 SubObjectPropertyOf(obo:COCHO_hasSource obo:COCHO_extraGCObjectProperty)
 ObjectPropertyDomain(obo:COCHO_hasSource obo:COCHO_ComputationalChemistryPublication)
@@ -1817,11 +1814,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasSecondaryStructure "has secondary st
 SubDataPropertyOf(obo:COCHO_hasSecondaryStructure obo:COCHO_hasMolecularData)
 DataPropertyDomain(obo:COCHO_hasSecondaryStructure obo:COCHO_Residue)
 DataPropertyRange(obo:COCHO_hasSecondaryStructure rdfs:Literal)
-
-# Data Property: obo:COCHO_hasSource (Source of calculations (software))
-
-SubDataPropertyOf(obo:COCHO_hasSource obo:COCHO_extraGCDataProperty)
-DataPropertyRange(obo:COCHO_hasSource rdfs:Literal)
 
 # Data Property: obo:COCHO_hasSpinType (has spin type)
 
