@@ -405,7 +405,6 @@ Declaration(ObjectProperty(obo:COCHO_hasParameterSet))
 Declaration(ObjectProperty(obo:COCHO_hasPropertyValue))
 Declaration(ObjectProperty(obo:COCHO_hasPublisher))
 Declaration(ObjectProperty(obo:COCHO_hasQuantity))
-Declaration(ObjectProperty(obo:COCHO_hasQuantumMechanics))
 Declaration(ObjectProperty(obo:COCHO_hasRMSGradient))
 Declaration(ObjectProperty(obo:COCHO_hasResidue))
 Declaration(ObjectProperty(obo:COCHO_hasResidueProperty))
@@ -514,7 +513,6 @@ Declaration(NamedIndividual(obo:COCHO_kiloJoules))
 Declaration(NamedIndividual(obo:COCHO_kmPerMol))
 Declaration(NamedIndividual(obo:COCHO_Mm+))
 Declaration(AnnotationProperty(obo:COCHO_hasMolecularMechanics))
-Declaration(AnnotationProperty(obo:COCHO_hasQuantumMechanics))
 Declaration(AnnotationProperty(obo:COCHO_isAbstract))
 Declaration(AnnotationProperty(obo:COCHO_termStatus))
 Declaration(AnnotationProperty(obo:COCHO_termStatusNote))
@@ -539,11 +537,6 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 
 AnnotationAssertion(rdfs:comment obo:COCHO_hasMolecularMechanics "A property that says (true/false) if there is MM calculation"@en)
 AnnotationAssertion(rdfs:label obo:COCHO_hasMolecularMechanics "There is Molecular Mechanical Calculation"@en)
-
-# Annotation Property: obo:COCHO_hasQuantumMechanics (There is Quantum Mechanical Calculation)
-
-AnnotationAssertion(rdfs:comment obo:COCHO_hasQuantumMechanics "A property that says (true/false) if there is QM calculation"@en)
-AnnotationAssertion(rdfs:label obo:COCHO_hasQuantumMechanics "There is Quantum Mechanical Calculation"@en)
 
 # Annotation Property: obo:COCHO_isAbstract (is abstract)
 
@@ -1279,11 +1272,6 @@ AnnotationAssertion(rdfs:comment obo:COCHO_hasQuantity "A property that defines 
 AnnotationAssertion(rdfs:label obo:COCHO_hasQuantity "Quantity"@en)
 SubObjectPropertyOf(obo:COCHO_hasQuantity obo:COCHO_extraGCObjectProperty)
 
-# Object Property: obo:COCHO_hasQuantumMechanics (There is Quantum Mechanical Calculation)
-
-SubObjectPropertyOf(obo:COCHO_hasQuantumMechanics obo:COCHO_hasCalculationOn)
-ObjectPropertyDomain(obo:COCHO_hasQuantumMechanics obo:COCHO_Calculation)
-
 # Object Property: obo:COCHO_hasRMSGradient (has RMS Gradient)
 
 AnnotationAssertion(rdfs:comment obo:COCHO_hasRMSGradient "A property that describes RMS gradient of the computations."@en)
@@ -1552,6 +1540,7 @@ AnnotationAssertion(rdfs:label obo:COCHO_yAxisUnit "Y Axis Unit"@en)
 SubObjectPropertyOf(obo:COCHO_yAxisUnit obo:COCHO_extraGCObjectProperty)
 ObjectPropertyDomain(obo:COCHO_yAxisUnit obo:COCHO_InfraRedSpectrum)
 
+
 ############################
 #   Data Properties
 ############################
@@ -1815,7 +1804,11 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasPublicationData "Generic Datatype Pr
 
 # Data Property: obo:COCHO_hasQuantumMechanics (There is Quantum Mechanical Calculation)
 
+AnnotationAssertion(rdfs:comment obo:COCHO_hasQuantumMechanics "A property that says (true/false) if there is QM calculation"@en)
+AnnotationAssertion(rdfs:label obo:COCHO_hasQuantumMechanics "There is Quantum Mechanical Calculation"@en)
 SubDataPropertyOf(obo:COCHO_hasQuantumMechanics obo:COCHO_extraGCDataProperty)
+DataPropertyDomain(obo:COCHO_hasQuantumMechanics obo:COCHO_Calculation)
+DataPropertyRange(obo:COCHO_hasQuantumMechanics xsd:boolean)
 
 # Data Property: obo:COCHO_hasSecondaryStructure (has secondary structure)
 
