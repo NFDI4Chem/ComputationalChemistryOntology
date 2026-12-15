@@ -473,7 +473,6 @@ Declaration(DataProperty(obo:COCHO_hasNumber))
 Declaration(DataProperty(obo:COCHO_hasNumberOfAtoms))
 Declaration(DataProperty(obo:COCHO_hasOpenShellTreatment))
 Declaration(DataProperty(obo:COCHO_hasOrbitalCount))
-Declaration(DataProperty(obo:COCHO_hasOrbitalSymmetry))
 Declaration(DataProperty(obo:COCHO_hasOrganization))
 Declaration(DataProperty(obo:COCHO_hasOutput))
 Declaration(DataProperty(obo:COCHO_hasPeakCount))
@@ -1785,10 +1784,6 @@ DataPropertyRange(obo:COCHO_hasOpenShellTreatment rdfs:Literal)
 # Data Property: obo:COCHO_hasOrbitalCount (has orbital count)
 
 DataPropertyRange(obo:COCHO_hasOrbitalCount xsd:int)
-
-# Data Property: obo:COCHO_hasOrbitalSymmetry (has orbital symmetry)
-
-DataPropertyRange(obo:COCHO_hasOrbitalSymmetry xsd:string)
 
 # Data Property: obo:COCHO_hasOrganization (has organization)
 
