@@ -474,7 +474,6 @@ Declaration(DataProperty(obo:COCHO_hasPublicationData))
 Declaration(DataProperty(obo:COCHO_hasQuantumMechanics))
 Declaration(DataProperty(obo:COCHO_hasSecondaryStructure))
 Declaration(DataProperty(obo:COCHO_hasStatus))
-Declaration(DataProperty(obo:COCHO_hasSystemMultiplicity))
 Declaration(DataProperty(obo:COCHO_hasTag))
 Declaration(DataProperty(obo:COCHO_hasTechnology))
 Declaration(DataProperty(obo:COCHO_hasTextValue))
@@ -1804,10 +1803,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasStatus "has status")
 SubDataPropertyOf(obo:COCHO_hasStatus obo:COCHO_hasPublicationData)
 DataPropertyDomain(obo:COCHO_hasStatus obo:COCHO_ComputationalChemistryPublication)
 DataPropertyRange(obo:COCHO_hasStatus xsd:string)
-
-# Data Property: obo:COCHO_hasSystemMultiplicity (has system multiplicity)
-
-DataPropertyRange(obo:COCHO_hasSystemMultiplicity xsd:positiveInteger)
 
 # Data Property: obo:COCHO_hasTag (Tag for the calculation)
 
