@@ -439,7 +439,6 @@ Declaration(ObjectProperty(obo:COCHO_yAxis))
 Declaration(ObjectProperty(obo:COCHO_yAxisUnit))
 Declaration(DataProperty(obo:COCHO_extraGCDataProperty))
 Declaration(DataProperty(obo:COCHO_hasAtomCount))
-Declaration(DataProperty(obo:COCHO_hasAtomProperty))
 Declaration(DataProperty(obo:COCHO_hasBondCount))
 Declaration(DataProperty(obo:COCHO_hasCategory))
 Declaration(DataProperty(obo:COCHO_hasChainNumber))
@@ -624,15 +623,14 @@ SubObjectPropertyOf(obo:COCHO_hasAtomCoordinateZ obo:COCHO_hasCoordinates)
 ObjectPropertyDomain(obo:COCHO_hasAtomCoordinateZ obo:COCHO_Atom)
 ObjectPropertyRange(obo:COCHO_hasAtomCoordinateZ obo:COCHO_FloatValue)
 
-# Object Property: obo:COCHO_hasAtomProperty (Generic property of atoms)
+# Object Property: obo:COCHO_hasAtomProperty (has atom property)
 
 AnnotationAssertion(rdfs:comment obo:COCHO_hasAtomProperty "A property that allows to declare a general property for an atom."@en)
 AnnotationAssertion(rdfs:comment obo:COCHO_hasAtomProperty "A property that allows to describe an atom, like NMR Shielding"@en)
-AnnotationAssertion(rdfs:label obo:COCHO_hasAtomProperty "Atom Property"@en)
-AnnotationAssertion(rdfs:label obo:COCHO_hasAtomProperty "Generic property of atoms"@en)
+AnnotationAssertion(rdfs:label obo:COCHO_hasAtomProperty "has atom property"@en)
 SubObjectPropertyOf(obo:COCHO_hasAtomProperty obo:COCHO_extraGCObjectProperty)
 ObjectPropertyDomain(obo:COCHO_hasAtomProperty obo:COCHO_Atom)
-ObjectPropertyRange(obo:COCHO_hasAtomProperty owl:ObjectProperty)
+ObjectPropertyRange(obo:COCHO_hasAtomProperty obo:COCHO_AtomProperty)
 
 # Object Property: obo:COCHO_hasAuthor (Author)
 
@@ -1525,10 +1523,6 @@ EquivalentDataProperties(obo:COCHO_hasAtomCount obo:COCHO_hasNumberOfAtoms)
 SubDataPropertyOf(obo:COCHO_hasAtomCount obo:COCHO_hasMolecularData)
 DataPropertyDomain(obo:COCHO_hasAtomCount ObjectUnionOf(obo:COCHO_MolecularSystem obo:COCHO_Molecule obo:COCHO_Residue))
 DataPropertyRange(obo:COCHO_hasAtomCount xsd:nonNegativeInteger)
-
-# Data Property: obo:COCHO_hasAtomProperty (Generic property of atoms)
-
-SubDataPropertyOf(obo:COCHO_hasAtomProperty obo:COCHO_hasMolecularData)
 
 # Data Property: obo:COCHO_hasBondCount (has bond count)
 
