@@ -479,7 +479,6 @@ Declaration(DataProperty(obo:COCHO_hasSystemMultiplicity))
 Declaration(DataProperty(obo:COCHO_hasTag))
 Declaration(DataProperty(obo:COCHO_hasTechnology))
 Declaration(DataProperty(obo:COCHO_hasTextValue))
-Declaration(DataProperty(obo:COCHO_hasUnoccupiedOrbitalsIncluded))
 Declaration(DataProperty(obo:COCHO_hasValue))
 Declaration(DataProperty(obo:COCHO_hasVectorValue))
 Declaration(DataProperty(obo:COCHO_hasVersion))
@@ -1423,7 +1422,7 @@ ObjectPropertyDomain(obo:COCHO_hasUnit obo:COCHO_Value)
 
 # Object Property: obo:COCHO_hasUnoccupiedOrbitalsIncluded (has unoccupied orbitals included)
 
-AnnotationAssertion(rdfs:comment obo:COCHO_hasUnoccupiedOrbitalsIncluded "A property that describes the inclusion of occupied orbitals in electronic spectra calculations."@en)
+AnnotationAssertion(rdfs:comment obo:COCHO_hasUnoccupiedOrbitalsIncluded "A property that describes the inclusion of unoccupied orbitals in electronic spectra calculations."@en)
 AnnotationAssertion(rdfs:isDefinedBy obo:COCHO_hasUnoccupiedOrbitalsIncluded <http://chemicalsemantics.com/>)
 AnnotationAssertion(rdfs:label obo:COCHO_hasUnoccupiedOrbitalsIncluded "has unoccupied orbitals included"@en)
 SubObjectPropertyOf(obo:COCHO_hasUnoccupiedOrbitalsIncluded obo:COCHO_hasMolecularFeature)
@@ -1836,10 +1835,6 @@ DataPropertyRange(obo:COCHO_hasTechnology rdfs:Literal)
 AnnotationAssertion(rdfs:comment obo:COCHO_hasTextValue "A property ..."@en)
 AnnotationAssertion(rdfs:label obo:COCHO_hasTextValue "Text Value"@en)
 SubDataPropertyOf(obo:COCHO_hasTextValue obo:COCHO_extraGCDataProperty)
-
-# Data Property: obo:COCHO_hasUnoccupiedOrbitalsIncluded (has unoccupied orbitals included)
-
-DataPropertyRange(obo:COCHO_hasUnoccupiedOrbitalsIncluded xsd:int)
 
 # Data Property: obo:COCHO_hasValue (has value)
 
