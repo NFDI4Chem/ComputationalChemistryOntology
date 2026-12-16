@@ -394,7 +394,6 @@ Declaration(ObjectProperty(obo:COCHO_hasOccupancy))
 Declaration(ObjectProperty(obo:COCHO_hasOccupiedOrbitalsIncluded))
 Declaration(ObjectProperty(obo:COCHO_hasOpenShellTreatment))
 Declaration(ObjectProperty(obo:COCHO_hasOrbital))
-Declaration(ObjectProperty(obo:COCHO_hasOrbitalCount))
 Declaration(ObjectProperty(obo:COCHO_hasOrbitalEnergy))
 Declaration(ObjectProperty(obo:COCHO_hasOrbitalSymmetry))
 Declaration(ObjectProperty(obo:COCHO_hasOscillatorStrength))
@@ -1177,13 +1176,6 @@ SubObjectPropertyOf(obo:COCHO_hasOrbital obo:COCHO_hasResult)
 ObjectPropertyDomain(obo:COCHO_hasOrbital obo:COCHO_WaveFunction)
 ObjectPropertyRange(obo:COCHO_hasOrbital obo:COCHO_Orbital)
 
-# Object Property: obo:COCHO_hasOrbitalCount (has orbital count)
-
-AnnotationAssertion(rdfs:comment obo:COCHO_hasOrbitalCount "A property that defines the number of electron orbitals"@en)
-AnnotationAssertion(rdfs:isDefinedBy obo:COCHO_hasOrbitalCount <http://chemicalsemantics.com/>)
-AnnotationAssertion(rdfs:label obo:COCHO_hasOrbitalCount "has orbital count"@en)
-SubObjectPropertyOf(obo:COCHO_hasOrbitalCount obo:COCHO_hasMolecularFeature)
-
 # Object Property: obo:COCHO_hasOrbitalEnergy (has orbital energy)
 
 AnnotationAssertion(rdfs:comment obo:COCHO_hasOrbitalEnergy "A property that describes the orbital energy."@en)
@@ -1739,6 +1731,9 @@ SubDataPropertyOf(obo:COCHO_hasNumberOfAtoms obo:COCHO_hasMolecularData)
 
 # Data Property: obo:COCHO_hasOrbitalCount (has orbital count)
 
+AnnotationAssertion(rdfs:comment obo:COCHO_hasOrbitalCount "A property that defines the number of electron orbitals"@en)
+AnnotationAssertion(rdfs:isDefinedBy obo:COCHO_hasOrbitalCount <http://chemicalsemantics.com/>)
+AnnotationAssertion(rdfs:label obo:COCHO_hasOrbitalCount "has orbital count"@en)
 DataPropertyRange(obo:COCHO_hasOrbitalCount xsd:int)
 
 # Data Property: obo:COCHO_hasOrganization (has organization)
