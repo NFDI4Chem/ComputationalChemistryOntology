@@ -474,7 +474,6 @@ Declaration(DataProperty(obo:COCHO_hasPropertyCount))
 Declaration(DataProperty(obo:COCHO_hasPublicationData))
 Declaration(DataProperty(obo:COCHO_hasQuantumMechanics))
 Declaration(DataProperty(obo:COCHO_hasSecondaryStructure))
-Declaration(DataProperty(obo:COCHO_hasSpinType))
 Declaration(DataProperty(obo:COCHO_hasStatus))
 Declaration(DataProperty(obo:COCHO_hasSystemMultiplicity))
 Declaration(DataProperty(obo:COCHO_hasTag))
@@ -1803,10 +1802,6 @@ AnnotationAssertion(rdfs:label obo:COCHO_hasSecondaryStructure "has secondary st
 SubDataPropertyOf(obo:COCHO_hasSecondaryStructure obo:COCHO_hasMolecularData)
 DataPropertyDomain(obo:COCHO_hasSecondaryStructure obo:COCHO_Residue)
 DataPropertyRange(obo:COCHO_hasSecondaryStructure rdfs:Literal)
-
-# Data Property: obo:COCHO_hasSpinType (has spin type)
-
-DataPropertyRange(obo:COCHO_hasSpinType rdfs:Literal)
 
 # Data Property: obo:COCHO_hasStatus (has status)
 
