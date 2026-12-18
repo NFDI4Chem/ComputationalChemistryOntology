@@ -1037,11 +1037,11 @@ SubObjectPropertyOf(obo:COCHO_hasMolecularComputation obo:COCHO_extraGCObjectPro
 ObjectPropertyDomain(obo:COCHO_hasMolecularComputation obo:COCHO_MolecularSystem)
 ObjectPropertyRange(obo:COCHO_hasMolecularComputation obo:COCHO_MolecularComputation)
 
-# Object Property: obo:COCHO_hasMolecularFeature (has generic molecular feature)
+# Object Property: obo:COCHO_hasMolecularFeature (has molecular feature)
 
 AnnotationAssertion(rdfs:comment obo:COCHO_hasMolecularFeature "Generic Object Property for Molecular Features related to computations")
 AnnotationAssertion(rdfs:isDefinedBy obo:COCHO_hasMolecularFeature <http://chemicalsemantics.com/>)
-AnnotationAssertion(rdfs:label obo:COCHO_hasMolecularFeature "has generic molecular feature"@en)
+AnnotationAssertion(rdfs:label obo:COCHO_hasMolecularFeature "has molecular feature"@en)
 
 # Object Property: obo:COCHO_hasMolecularProperty (Generic Molecular Property)
 
